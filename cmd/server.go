@@ -132,7 +132,7 @@ func main() {
 // @Success 200 {string} string "Hello, World!"
 // @Router / [get]
 func hello(c echo.Context) error {
-	return c.String(http.StatusOK, "Hello, World!")
+	return c.String(http.StatusOK, "Hello, World! with")
 }
 
 // @Summary Checkhealth
